@@ -1,0 +1,2 @@
+# ICAI_Sistem_Penilaian_Efektivitas_Kolaborasi_Antar_Instansi_KAB_SUMEDANG
+Sistem informasi
